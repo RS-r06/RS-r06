@@ -8,9 +8,20 @@ I am looking for a junior developer or internship role.
 ## What I work with
 
 Python, pandas, matplotlib, seaborn, plotly, scikit-learn, Jupyter, Java, C#,
-SQL Server, HTML, CSS, JavaScript, Linux, Git
+SQL Server, HTML, CSS, JavaScript, Solidity, Hardhat, Linux, Git
 
 ## Projects
+
+### [Credential-Registry](https://github.com/RS-r06/Credential-Registry)
+
+University degrees that anyone can check in seconds. A Solidity smart contract
+records each batch of graduates as one hash, so no personal details go on the
+blockchain. Graduates choose which details to show, and older degrees stay
+valid if someone steals the university's key.
+**[Try to cheat it in your browser](https://rs-r06.github.io/Credential-Registry/).**
+Built with Claude as a learning project.
+
+<a href="https://rs-r06.github.io/Credential-Registry/"><img src="https://raw.githubusercontent.com/RS-r06/Credential-Registry/main/docs/screenshot.jpg" width="600" alt="A certificate with two lines blacked out, beside the employer's answer: valid, with those two details withheld"></a>
 
 ### [Breast-Cancer-Survival-Model](https://github.com/RS-r06/Breast-Cancer-Survival-Model)
 
