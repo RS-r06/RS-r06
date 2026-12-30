@@ -8,9 +8,21 @@ I am looking for a junior developer or internship role.
 ## What I work with
 
 Python, pandas, matplotlib, seaborn, plotly, scikit-learn, Jupyter, Java, C#,
-SQL Server, HTML, CSS, JavaScript, Solidity, Hardhat, Linux, Git
+SQL Server, SQLite, HTML, CSS, JavaScript, FastAPI, Solidity, Hardhat, Linux,
+Git
 
 ## Projects
+
+### [Oilfield-Digital-Twin](https://github.com/RS-r06/Oilfield-Digital-Twin)
+
+A live copy of six simulated oil wells that keeps itself in step with their
+sensors. It works out what no sensor can measure, names faults, forecasts pump
+failures and suggests pump speeds. On wells it had never seen, it named 89% of
+faults correctly, against 57% from the raw sensors.
+**[Play a recorded year in your browser](https://rs-r06.github.io/Oilfield-Digital-Twin/).**
+Built with Claude as a learning project.
+
+<a href="https://rs-r06.github.io/Oilfield-Digital-Twin/"><img src="https://raw.githubusercontent.com/RS-r06/Oilfield-Digital-Twin/main/docs/screenshot.jpg" width="600" alt="The twin's page for well 3: flow and pump health over 226 days, a warning about inflow loss, and what-if sliders"></a>
 
 ### [Credential-Registry](https://github.com/RS-r06/Credential-Registry)
 
